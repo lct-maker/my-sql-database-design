@@ -3,7 +3,7 @@
 ## Project Overview
 This project involved designing and implementing a
 relational database for a membership and class
-registration management system.
+registration management system based on a business case.
 
 ## Technologies
 - MySQL
